@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bento-bg: #020617;
+  --color-bento-card: rgba(30, 41, 59, 0.5);
+  --color-bento-border: rgba(71, 85, 105, 0.3);
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-bento-bg text-[#f8fafc] antialiased;
+  }
+}
+
+.bento-card {
+  @apply bg-bento-card border border-bento-border rounded-2xl p-4 backdrop-blur-md transition-all duration-300;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 12px;
+}
